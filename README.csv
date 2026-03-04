@@ -1,0 +1,16 @@
+# Ejercicio con repositorio de GIT Sesion 3
+
+## lector_csv
+
+**lector_csv** es un repositorio de git que vamos a utilizar para crear un programa básico
+que lee un fichero csv y lo procesa.
+
+El objetivo no es tanto la programacion del lector, como el uso del control de versiones.
+
+Las actividades que haremos son:
+
+* Crear un repositorio de git desde cero
+* Configurarlo para utilizar GitHub
+* Hacer pruebas de ramas y mezclas
+* Ejercicio de revision por pares
+
